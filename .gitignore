@@ -1,0 +1,9 @@
+# Keep private contact info, keys & generated env config out of GitHub
+.env
+.env.local
+js/env.js
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+node_modules/

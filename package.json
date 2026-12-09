@@ -1,0 +1,9 @@
+{
+  "name": "prabhat-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-framework HTML/CSS/JS portfolio with .env build injection for static hosts",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

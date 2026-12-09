@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prabhat Kumar — Full-Stack Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Prabhat Kumar — Full-Stack Software Engineer building fast, scalable React, Next.js, Node.js, and modern web experiences."
+  />
+  <meta property="og:title" content="Prabhat Kumar — Full-Stack Software Engineer" />
+  <meta
+    property="og:description"
+    content="Explore featured engineering projects, architecture case studies, and interactive portfolio built with pure HTML, CSS, and JavaScript."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Preconnect & Modern Typography Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css?v=11" />
+</head>
+<body>
+  <!-- Top scroll progress indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Subtle ambient grid, drifting aurora & grain -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow"></div>
+    <div class="ambient-glow-secondary"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-noise"></div>
+  </div>
+
+  <!-- Skip to content for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Floating Glass Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Prabhat Kumar Home">
+        <span class="brand-mark">PK</span>
+        <span class="brand-name">Prabhat Kumar</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link active" data-section="overview">Overview</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="open-cmd-btn"
+          aria-label="Open command palette"
+          title="Quick Command Palette (Ctrl + K)"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <span class="cmd-label">Menu</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch Dark / Light theme"
+        >
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#overview" class="mobile-nav-link">Overview</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#stack" class="mobile-nav-link">Stack</a>
+      <a href="#achievements" class="mobile-nav-link">Achievements</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO + BENTO OVERVIEW -->
+    <section class="section hero-section" id="overview">
+      <div class="container">
+        <div class="bento-hero-grid">
+          <!-- Main Hero Bento Card -->
+          <article class="bento-card hero-card spotlight-card reveal">
+            <div class="hero-top-row">
+              <div class="author-chip">
+                <span class="author-avatar" aria-hidden="true">PK</span>
+                <div class="author-meta">
+                  <strong id="hero-author-name">Prabhat Kumar</strong>
+                  <span id="hero-author-role">Full-Stack Software Engineer</span>
+                </div>
+              </div>
+              <span class="status-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span id="hero-badge">Open to 2026 Roles</span>
+              </span>
+            </div>
+
+            <div class="hero-copy-block">
+              <span class="preview-tag" id="hero-tag">IIIT Ranchi · B.Tech '27</span>
+              <h1 class="hero-title" id="hero-headline">
+                Full-Stack Engineer building scalable React, Node &amp; GenAI products.
+              </h1>
+              <p class="hero-subtitle" id="hero-subheadline">
+                Final-year B.Tech student at IIIT Ranchi with 11 months of full-stack internship experience at Sociolinq, LeetCode Knight (Top 4.9%), and hands-on experience shipping RAG-powered AI &amp; real-time web apps.
+              </p>
+            </div>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore Projects</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+              </a>
+
+              <a href="#contact" class="btn btn-secondary" id="resume-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span>Resume</span>
+              </a>
+
+              <button type="button" class="btn btn-ghost copy-email-btn" id="hero-copy-email">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span>Copy Email</span>
+              </button>
+            </div>
+
+            <div class="hero-metrics" id="hero-metrics"></div>
+          </article>
+
+          <!-- Right Side Stacked Bento Widgets -->
+          <div class="hero-side-stack">
+            <!-- Interactive Code Identity / Activity Bento Card -->
+            <article class="bento-card terminal-card spotlight-card reveal">
+              <div class="terminal-header">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="terminal-tabs" role="tablist" aria-label="Developer widget view">
+                  <button type="button" class="term-tab active" data-term-tab="config" role="tab" aria-selected="true">
+                    <span id="code-filename">prabhat.config.ts</span>
+                  </button>
+                  <button type="button" class="term-tab" data-term-tab="activity" role="tab" aria-selected="false">
+                    activity.log
+                  </button>
+                </div>
+                <span class="terminal-badge">LIVE</span>
+              </div>
+              <pre class="terminal-body" id="code-bio"></pre>
+              <div class="activity-panel" id="activity-panel" hidden>
+                <div class="activity-head">
+                  <span>Shipping Cadence (Last 12 Weeks)</span>
+                  <strong class="activity-streak">● Active</strong>
+                </div>
+                <div class="heatmap-grid" id="heatmap-grid" aria-label="Contribution activity grid"></div>
+                <div class="activity-foot">
+                  <span>Less</span>
+                  <div class="heatmap-legend" aria-hidden="true">
+                    <i data-lvl="0"></i><i data-lvl="1"></i><i data-lvl="2"></i><i data-lvl="3"></i><i data-lvl="4"></i>
+                  </div>
+                  <span>More</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Live Location & Quick Socials Bento -->
+            <div class="mini-bento-pair">
+              <article class="bento-card mini-card spotlight-card reveal">
+                <span class="mini-label">Local Time</span>
+                <div class="live-clock" id="live-clock">--:--:--</div>
+                <div class="mini-sub" id="profile-location">India (IST)</div>
+              </article>
+
+              <article class="bento-card mini-card spotlight-card reveal">
+                <span class="mini-label">Connect</span>
+                <div class="social-pills" id="social-pills">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill" id="hero-github" aria-label="GitHub">
+                    GitHub ↗
+                  </a>
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" id="hero-linkedin" aria-label="LinkedIn">
+                    LinkedIn ↗
+                  </a>
+                </div>
+                <div class="mini-sub">Fast response · &lt; 24h</div>
+              </article>
+            </div>
+
+            <!-- Compact Coding Profiles & Focus Card -->
+            <article class="bento-card coding-radar-card spotlight-card reveal">
+              <div class="coding-radar-head">
+                <span class="mini-label">Coding Profiles</span>
+                <span class="radar-focus">Top 4.9% LC</span>
+              </div>
+              <div class="coding-pills" id="hero-coding-pills"></div>
+              <div class="mini-sub">Focus: Full-Stack · GenAI / RAG · DSA</div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Recruiter Highlight Strip (Bento 3-column) -->
+        <div class="bento-pillars reveal">
+          <div class="bento-card pillar-card spotlight-card">
+            <div class="pillar-icon">01</div>
+            <h3>Full-Stack Product Craft</h3>
+            <p>11 months shipping responsive React.js workflows &amp; REST API integrations at Sociolinq for real business modules.</p>
+          </div>
+          <div class="bento-card pillar-card spotlight-card">
+            <div class="pillar-icon">02</div>
+            <h3>GenAI, RAG &amp; Real-Time</h3>
+            <p>Hands-on building RAG embedding pipelines with Gemini API + Vector DB, and Socket.io low-latency messaging systems.</p>
+          </div>
+          <div class="bento-card pillar-card spotlight-card">
+            <div class="pillar-icon">03</div>
+            <h3>DSA &amp; Problem Solving</h3>
+            <p>LeetCode Knight (1888 · Top 4.9%), Codeforces Specialist, CodeChef 3★, and 450+ DSA problems solved.</p>
+          </div>
+        </div>
+        <!-- Infinite Edge-Faded Tech Marquee -->
+        <div class="marquee-wrap reveal" aria-label="Core Technologies">
+          <div class="marquee-track" id="marquee-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title">Featured Projects &amp; Case Studies</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (7)</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / ML &amp; GenAI</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend / JS</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION TIMELINE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">Journey</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+          </div>
+          <p class="section-desc">Internship delivery at Sociolinq and B.Tech foundations at IIIT Ranchi.</p>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- BENTO TECH STACK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">Capabilities</span>
+            <h2 class="section-title">Technical Toolkit</h2>
+          </div>
+          <p class="section-desc">Languages, frameworks, databases, and GenAI stack used in production &amp; projects.</p>
+        </div>
+
+        <div class="skills-bento" id="skills-bento"></div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & COMPETITIVE PROGRAMMING -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">Proof of Problem Solving</span>
+            <h2 class="section-title">Competitive Programming &amp; Hackathons</h2>
+          </div>
+          <p class="section-desc">Consistent contest ratings across global platforms and hardware/robotics prototyping.</p>
+        </div>
+
+        <div class="achievements-bento" id="achievements-bento"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="bento-card contact-bento spotlight-card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Let's Connect</span>
+            <h2 class="contact-title">Hiring for Software Engineer / Full-Stack roles?</h2>
+            <p class="contact-copy">
+              Final-year IIIT Ranchi student with internship experience at Sociolinq—ready to contribute to full-stack web products, APIs, and AI-powered applications.
+            </p>
+
+            <div class="contact-actions">
+              <button type="button" class="btn btn-primary copy-email-btn" id="contact-copy-email">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span id="contact-email-text">Copy Email</span>
+              </button>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="contact-linkedin">
+                LinkedIn ↗
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="contact-github">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+            <div class="form-row">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Recruiter / Hiring Manager" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-email">Work Email</label>
+              <input id="sender-email" name="email" type="email" placeholder="name@company.com" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-msg">Message</label>
+              <textarea id="sender-msg" name="message" rows="3" placeholder="Role details, interview invite, or quick hello..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">Send Message</button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Designed &amp; built with pure <strong>HTML, CSS &amp; Vanilla JS</strong> · © <span id="footer-year">2026</span> Prabhat Kumar</p>
+      <p class="footer-hint">Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere for quick navigation</p>
+    </div>
+  </footer>
+
+  <!-- Native <dialog>: Project Case Study Modal -->
+  <dialog class="modal-dialog" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-head">
+        <div>
+          <span class="modal-badge" id="modal-category">Full-Stack</span>
+          <h3 class="modal-title" id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="close-project-modal" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="modal-tagline" id="modal-tagline"></p>
+
+      <div class="modal-grid">
+        <div class="modal-block">
+          <h4>The Problem</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-block">
+          <h4>Architecture &amp; Solution</h4>
+          <p id="modal-solution"></p>
+        </div>
+      </div>
+
+      <div class="modal-highlights">
+        <h4>Key Highlights &amp; Impact</h4>
+        <ul id="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-stack" id="modal-stack"></div>
+
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-live">Live Demo ↗</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="modal-github">View Source ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog>: Recruiter Command Palette (Ctrl+K) -->
+  <dialog class="cmd-dialog" id="cmd-dialog" aria-label="Command Palette">
+    <div class="cmd-surface">
+      <div class="cmd-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          type="text"
+          id="cmd-input"
+          placeholder="Search sections, projects, or quick actions..."
+          autocomplete="off"
+        />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/env.js?v=11"></script>
+  <script src="js/data.js?v=11"></script>
+  <script src="js/main.js?v=11"></script>
+</body>
+</html>
